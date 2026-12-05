@@ -272,3 +272,22 @@ void detener() {
   moverMotor(1, BIN1, BIN2, 0);
 }
 ```
+## 12. Paquete de Visión y Seguimiento (`futbol_rc`)
+
+El paquete `futbol_rc` reúne los scripts y archivos de calibración para detectar la pelota y coordinar el seguimiento desde cámara.
+
+### Descarga del Paquete
+
+- [📦 Descargar paquete `futbol_rc` (ZIP)](../recursos/imgs/CREO%20QUE%20ESTE%20ES%20EL%20BUENO%20BUENO.zip)
+
+### Resumen de Cada Apartado del ZIP
+
+- **`futbol_rc/detectar_pelota.py`:** Segmenta la pelota por color y área mínima usando la configuración de color y calcula su posición en el cuadro de video.
+- **`futbol_rc/seguir_pelota.py`:** Integra la captura de cámara, la detección de la pelota y los parámetros del vehículo y la portería para calcular las acciones de seguimiento.
+- **`futbol_rc/config_camara.json`:** Almacena la configuración de la cámara empleada para la captura de video.
+- **`futbol_rc/config_coche.json`:** Guarda los ajustes y parámetros asociados al coche en la cancha.
+- **`futbol_rc/config_porteria.json`:** Define las referencias o coordenadas de la portería.
+- **`futbol_rc/config_pelota.json`:** Contiene los rangos de color y umbrales para identificar la pelota.
+- **`futbol_rc/requirements.txt`:** Lista las dependencias de Python necesarias para ejecutar los scripts.
+- **`futbol_rc/LEEME.txt`:** Incluye las notas y guías de uso del paquete.
+- **`futbol_rc/__pycache__/detectar_pelota.cpython-315.pyc`:** Bytecode compilado generado automáticamente por Python para acelerar la importación del módulo.
