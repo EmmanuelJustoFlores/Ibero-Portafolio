@@ -279,7 +279,8 @@ Se incorporó una nueva versión del chasis para alojar los componentes y planes
 <img width="952" height="516" alt="image" src="https://github.com/user-attachments/assets/e0f71b97-2e2a-4076-a2ca-7648a8a03be2" />
 
 - [📥 Descargar Nuevo Chasis (.STL)](../recursos/imgs/Chasis_Nuevo.STL)
-El paquete `futbol_rc` reúne los scripts y archivos de calibración para detectar la pelota y coordinar el seguimiento desde cámara.
+
+- El paquete `futbol_rc` reúne los scripts y archivos de calibración para detectar la pelota y coordinar el seguimiento desde cámara.
 
 ### Descarga del Paquete
 
